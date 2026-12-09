@@ -1,0 +1,164 @@
+{
+    "patients": {
+        "1": {
+            "patient_id": 1
+        }
+    },
+    "lymph_node_blocks": {
+        "1": {
+            "patient_id": 1,
+            "lymph_node_block_id": "EXAMPLE_BLOCK"
+        }
+    },
+    "lymph_nodes": {
+        "1": {
+            "patient_id": 1,
+            "lymph_node_block_id": "EXAMPLE_BLOCK",
+            "lymph_node_id": "ln_0"
+        },
+        "2": {
+            "patient_id": 1,
+            "lymph_node_block_id": "EXAMPLE_BLOCK",
+            "lymph_node_id": "ln_1"
+        }
+    },
+    "he_images": {
+        "1": {
+            "patient_id": 1,
+            "lymph_node_block_id": "EXAMPLE_BLOCK",
+            "primary_tumor_id": "",
+            "distant_metastasis_id": "",
+            "path": "example_data/he/EXAMPLE_BLOCK.mrxs",
+            "axis_order": "WH",
+            "resolution_um": [
+                0.1,
+                0.1
+            ],
+            "shape": [
+                200000,
+                450000
+            ],
+            "pyramid": [
+                1.0,
+                2.0,
+                4.0,
+                8.0,
+                16.0,
+                32.0,
+                64.0,
+                128.0,
+                256.0
+            ],
+            "uncompressed_size_gb": 251.4,
+            "size_gb": 2.5,
+            "bounding_box": {
+                "x_min": 7000,
+                "y_min": 250000,
+                "x_max": 150000,
+                "y_max": 380000
+            },
+            "annotation_file": "example_data/he/EXAMPLE_BLOCK.geojson",
+            "acquisition_site": "SiteA",
+            "double_he": null,
+            "version": "reembedded",
+            "landmark_files": {
+                "ln_0": "example_data/he/landmarks/EXAMPLE_BLOCK_ln_0.tsv",
+                "ln_1": "example_data/he/landmarks/EXAMPLE_BLOCK_ln_1.tsv"
+            }
+        }
+    },
+    "microct_volumes": {
+        "1": {
+            "patient_id": 1,
+            "lymph_node_block_id": "EXAMPLE_BLOCK",
+            "primary_tumor_id": "",
+            "distant_metastasis_id": "",
+            "path": "example_data/microct/EXAMPLE_BLOCK",
+            "axis_order": "WHD",
+            "resolution_um": [
+                4.5,
+                4.5,
+                4.5
+            ],
+            "shape": [
+                4000,
+                4000,
+                1500
+            ],
+            "size_gb": 48.0,
+            "with_cassette": false,
+            "acquisition_site": "SiteB",
+            "is_stored_3d": false,
+            "z_orientation": "auto",
+            "crop": {},
+            "intensity_calibration": null,
+            "version": "reembedded",
+            "landmark_files": {
+                "ln_0": "example_data/microct/landmarks/EXAMPLE_BLOCK_ln_0.csv",
+                "ln_1": "example_data/microct/landmarks/EXAMPLE_BLOCK_ln_1.csv"
+            }
+        }
+    },
+    "lsfm_volumes": {
+        "1": {
+            "patient_id": 1,
+            "lymph_node_block_id": "EXAMPLE_BLOCK",
+            "lymph_node_id": "ln_0",
+            "primary_tumor_id": "",
+            "distant_metastasis_id": "",
+            "path": "example_data/lsfm/EXAMPLE_BLOCK/ln_0.ome.zarr",
+            "axis_order": "CZYX",
+            "resolution_um": [
+                1.0,
+                2.0,
+                2.0,
+                2.0
+            ],
+            "shape": [
+                4,
+                1600,
+                5000,
+                3400
+            ],
+            "acquisition_site": "SiteC",
+            "channels": [
+                "488",
+                "520",
+                "590",
+                "638"
+            ],
+            "scale_number": 4,
+            "lymph_node_bounding_box_um": null
+        },
+        "2": {
+            "patient_id": 1,
+            "lymph_node_block_id": "EXAMPLE_BLOCK",
+            "lymph_node_id": "ln_1",
+            "primary_tumor_id": "",
+            "distant_metastasis_id": "",
+            "path": "example_data/lsfm/EXAMPLE_BLOCK/ln_1.ome.zarr",
+            "axis_order": "CZYX",
+            "resolution_um": [
+                1.0,
+                2.0,
+                2.0,
+                2.0
+            ],
+            "shape": [
+                4,
+                2800,
+                2700,
+                3000
+            ],
+            "acquisition_site": "SiteC",
+            "channels": [
+                "488",
+                "520",
+                "590",
+                "638"
+            ],
+            "scale_number": 4,
+            "lymph_node_bounding_box_um": null
+        }
+    }
+}

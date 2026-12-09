@@ -1,0 +1,80 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the article listed under preferred-citation."
+title: 'multimodal-2d-3d-pathology: code for "A Practical Multimodal 2D-3D Pathology Workflow Integrating Histology, Micro-CT, and 3D Light-Sheet Fluorescence Microscopy"'
+abstract: >-
+  Code for a multistage registration pipeline that aligns H&E whole-slide images
+  and 3D light-sheet fluorescence microscopy (LSFM) volumes to whole-block micro-CT
+  of formalin-fixed paraffin-embedded lymph node blocks, at block, lymph node and
+  patch levels, and extracts aligned multimodal patches on demand.
+type: software
+license: BSD-3-Clause
+version: 1.0.0
+date-released: "2026-12-14"
+repository-code: "https://github.com/ghaeflig/multimodal-2d-3d-pathology"
+authors:
+  - given-names: Garance
+    family-names: Haefliger
+  - given-names: Gil
+    family-names: Coelho Tavares
+  - given-names: Parmida
+    family-names: Kouchakan
+  - given-names: Javier
+    family-names: Garcia-Baroja
+  - given-names: Nina
+    family-names: Baumgartner
+  - given-names: Ekaterina
+    family-names: Sedykh
+  - given-names: Elisa
+    family-names: Imbimbo
+  - given-names: Lorenzo
+    family-names: Chicchi
+  - given-names: Inti
+    family-names: Zlobec
+  - given-names: Ludovico
+    family-names: Silvestri
+  - given-names: Robert
+    family-names: Zboray
+  - given-names: Henning
+    family-names: Müller
+keywords:
+  - 3D pathology
+  - histology
+  - micro-CT
+  - light-sheet fluorescence microscopy
+  - multimodal registration
+  - lymph nodes
+preferred-citation:
+  type: article
+  title: "A Practical Multimodal 2D-3D Pathology Workflow Integrating Histology, Micro-CT, and 3D Light-Sheet Fluorescence Microscopy"
+  status: submitted
+  authors:
+    - given-names: Garance
+      family-names: Haefliger
+    - given-names: Gil
+      family-names: Coelho Tavares
+    - given-names: Parmida
+      family-names: Kouchakan
+    - given-names: Javier
+      family-names: Garcia-Baroja
+    - given-names: Nina
+      family-names: Baumgartner
+    - given-names: Ekaterina
+      family-names: Sedykh
+    - given-names: Elisa
+      family-names: Imbimbo
+    - given-names: Lorenzo
+      family-names: Chicchi
+    - given-names: Inti
+      family-names: Zlobec
+    - given-names: Ludovico
+      family-names: Silvestri
+    - given-names: Robert
+      family-names: Zboray
+    - given-names: Henning
+      family-names: Müller
+  # TODO: once published, set status to the published state (remove it) and add:
+  # journal: ""
+  # year: 2027
+  # volume: <volume>
+  # start: <article number>
+  # doi: "10.1186/xxxxx"

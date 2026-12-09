@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+lightning_logs/
+
+# Pipeline outputs
+results*/
+monitor_results/
+
+# Local settings: secrets and the block identifiers of the real-data tests (template: settings.example.json)
+settings.json
+
+# The database files hold clinical information and absolute data paths.
+# Remove these lines only once the files have been anonymised for release.
+database/*.json
+# Virtual example (no patient data), kept as a template of the database format.
+!database/example_database.json

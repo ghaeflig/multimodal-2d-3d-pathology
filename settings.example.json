@@ -1,0 +1,22 @@
+{
+    "test": {
+        "he_blocks": [
+            "<block_id>",
+            "<block_id>"
+        ],
+        "he_result_folder": "results",
+        "lsfm_block": "<block_id>",
+        "lsfm_database": "database/<database>.json",
+        "lsfm_result_folder": "results_unreembedded",
+        "lsfm_runs": [
+            {
+                "result_folder": "results",
+                "block": "<block_id>"
+            },
+            {
+                "result_folder": "results_unreembedded",
+                "block": "<block_id>"
+            }
+        ]
+    }
+}
