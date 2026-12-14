@@ -159,4 +159,5 @@ If you use this code, please cite the paper (see [CITATION.cff](CITATION.cff)):
 > Haefliger G, Coelho Tavares G, Kouchakan P, et al. A Practical Multimodal 2D-3D Pathology Workflow Integrating
 > Histology, Micro-CT, and 3D Light-Sheet Fluorescence Microscopy. Manuscript under review.
 
-The archived version of this code is available on Zenodo: DOI to be added.
+The code is archived on Zenodo: [10.5281/zenodo.25182811](https://doi.org/10.5281/zenodo.25182811) (v1.0.0), or
+[10.5281/zenodo.25182810](https://doi.org/10.5281/zenodo.25182810) for all versions.
